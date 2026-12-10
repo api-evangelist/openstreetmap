@@ -94,9 +94,9 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Openstreetmap Agentic Access](https://apis.io/agentic-access/openstreetmap/openstreetmap-agentic-access/)
+- [OpenStreetMap Agentic Access](https://apis.io/agentic-access/openstreetmap/openstreetmap-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (12)
 
 The data models the API reads and writes.
 
@@ -107,6 +107,9 @@ The data models the API reads and writes.
 - [NoteCollection](https://apis.io/schemas/openstreetmap/openstreetmap-notecollection/)
 - [OSMData](https://apis.io/schemas/openstreetmap/openstreetmap-osmdata/)
 - [Relation](https://apis.io/schemas/openstreetmap/openstreetmap-relation/)
+- [ReverseResult](https://apis.io/schemas/openstreetmap/openstreetmap-reverse-result/)
+- [SearchResults](https://apis.io/schemas/openstreetmap/openstreetmap-search-results/)
+- [Status](https://apis.io/schemas/openstreetmap/openstreetmap-status/)
 - [User](https://apis.io/schemas/openstreetmap/openstreetmap-user/)
 - [Way](https://apis.io/schemas/openstreetmap/openstreetmap-way/)
 
@@ -114,7 +117,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Openstreetmap Structure](https://apis.io/json-structure/openstreetmap/openstreetmap-structure/)
+- [OpenStreetMap Structure](https://apis.io/json-structure/openstreetmap/openstreetmap-structure/)
 
 #### JSON-LD (1)
 
@@ -152,43 +155,60 @@ Postman and Open Collection request collections.
 - [OpenStreetMap API v0.6 Capabilities Users API](https://apis.io/collections/openstreetmap/postman-openstreetmap-users-api/)
 - [OpenStreetMap API v0.6 Capabilities Ways API](https://apis.io/collections/openstreetmap/postman-openstreetmap-ways-api/)
 
-#### Governance rules (1)
+#### Overlays (11)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [OpenStreetMap Capabilities Api Phrasing Overlay](https://apis.io/overlays/openstreetmap/openstreetmap-capabilities-api-phrasing-overlay/)
+- [OpenStreetMap Changesets Api Phrasing Overlay](https://apis.io/overlays/openstreetmap/openstreetmap-changesets-api-phrasing-overlay/)
+- [OpenStreetMap Geocoding Api Phrasing Overlay](https://apis.io/overlays/openstreetmap/openstreetmap-geocoding-api-phrasing-overlay/)
+- [OpenStreetMap Map Data Api Phrasing Overlay](https://apis.io/overlays/openstreetmap/openstreetmap-map-data-api-phrasing-overlay/)
+- [OpenStreetMap Nodes Api Phrasing Overlay](https://apis.io/overlays/openstreetmap/openstreetmap-nodes-api-phrasing-overlay/)
+- [OpenStreetMap Notes Api Phrasing Overlay](https://apis.io/overlays/openstreetmap/openstreetmap-notes-api-phrasing-overlay/)
+- [OpenStreetMap Relations Api Phrasing Overlay](https://apis.io/overlays/openstreetmap/openstreetmap-relations-api-phrasing-overlay/)
+- [OpenStreetMap Status Api Phrasing Overlay](https://apis.io/overlays/openstreetmap/openstreetmap-status-api-phrasing-overlay/)
+- [OpenStreetMap Users Api Certification Overlay](https://apis.io/overlays/openstreetmap/openstreetmap-users-api-certification-overlay/)
+- [OpenStreetMap Users Api Phrasing Overlay](https://apis.io/overlays/openstreetmap/openstreetmap-users-api-phrasing-overlay/)
+- [OpenStreetMap Ways Api Phrasing Overlay](https://apis.io/overlays/openstreetmap/openstreetmap-ways-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [OpenStreetMap — jsonschema rules](https://apis.io/rules/openstreetmap/openstreetmap-jsonschema-spectral-rules/)
+- [OpenStreetMap API Rules](https://apis.io/rules/openstreetmap/openstreetmap-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Openstreetmap Authentication](https://apis.io/security/openstreetmap/openstreetmap-authentication/)
-- [Openstreetmap Domain Security](https://apis.io/security/openstreetmap/openstreetmap-domain-security/)
-- [Openstreetmap Vulnerability Disclosure](https://apis.io/security/openstreetmap/openstreetmap-vulnerability-disclosure/)
+- [OpenStreetMap Authentication](https://apis.io/security/openstreetmap/openstreetmap-authentication/)
+- [OpenStreetMap Domain Security](https://apis.io/security/openstreetmap/openstreetmap-domain-security/)
+- [OpenStreetMap Vulnerability Disclosure](https://apis.io/security/openstreetmap/openstreetmap-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Openstreetmap Scopes](https://apis.io/scopes/openstreetmap/openstreetmap-scopes/)
+- [OpenStreetMap Scopes](https://apis.io/scopes/openstreetmap/openstreetmap-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Openstreetmap Plans Pricing](https://apis.io/plans/openstreetmap/openstreetmap-plans-pricing/)
+- [OpenStreetMap Plans Pricing](https://apis.io/plans/openstreetmap/openstreetmap-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Openstreetmap Rate Limits](https://apis.io/rate-limits/openstreetmap/openstreetmap-rate-limits/)
+- [OpenStreetMap Rate Limits](https://apis.io/rate-limits/openstreetmap/openstreetmap-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Openstreetmap Finops](https://apis.io/finops/openstreetmap/openstreetmap-finops/)
+- [OpenStreetMap Finops](https://apis.io/finops/openstreetmap/openstreetmap-finops/)
 
 ## Where to find this API
 
@@ -198,24 +218,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://wiki.openstreetmap.org/wiki/API)
 - [Support](https://help.openstreetmap.org/)
 - [Blog](https://blog.openstreetmap.org/)
+- [Security](https://github.com/openstreetmap/operations/blob/master/SECURITY.md)
 - [Terms of service](https://osmfoundation.org/wiki/Terms_of_Use)
 - [Privacy policy](https://osmfoundation.org/wiki/Privacy_Policy)
 - [GitHub](https://github.com/openstreetmap)
 
 ## API Evangelist rating
 
-**Kin Score 44.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.4** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 60.5 |
+| Contract quality | 67.9 |
 | Contract governance | 9.8 |
-| Operational transparency | 23.7 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 46.4 |
-| Access clarity | 28.9 |
+| Access clarity | 36.2 |
 
-**Agent readiness 28.8** — agent-ready
+**Agent readiness 31.3** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -223,7 +244,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | — |
-| Auth Clarity | negotiable (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -234,12 +255,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | documented (partial credit) |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 40.2** — Government & Public Sector
 
